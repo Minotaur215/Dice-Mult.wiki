@@ -21,7 +21,7 @@ and generates the new attack stat for the damage.
 <img width="766" height="178" alt="image" src="https://github.com/user-attachments/assets/a9dadfbb-d528-4ec2-894d-c7dc4f1e3eb2" />
 
 
-The results can be changed by editing the "**const damage**" line. 
+The results can be changed by editing the "**diceScale**" line. 
 
 
 [(A + (roll - 1) * B)] with A being the lowest multiplier, and B being the additive increase of multiplier for each tier.
