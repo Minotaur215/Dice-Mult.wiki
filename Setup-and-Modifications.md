@@ -25,12 +25,3 @@ The results can be changed by editing the "**const damage**" line.
 
 
 [(A + (roll - 1) * B)] with A being the lowest multiplier, and B being the additive increase of multiplier for each tier.
-
-
-***
-
-If you wanted to make a dice roll for an item, like a strange potion healing a random amount, you could do something like this:
-
-const healing = multiplier * 150 * (0.5 + (roll - 1) * 0.3);
-            $gameVariables.setValue(5, healing);
-* healing replaces damage. This ranges from +75 to +300.
