@@ -12,7 +12,7 @@ Step 4: In the dropdown menu, "Dice_Mult" should be listed.
 Step 5: Exit the plugin manager and save the project.
 
 ## Modifications:
-Originally, this plugin was meant for random attack multipliers on Rogue skills: [4 * attackStat * (0.5 + (roll - 1) * 0.3)].
+Originally, this plugin was meant for random attack multipliers on Rogue skills: [attackStat * (0.5 + (roll - 1) * 0.3)].
 ***
 
 Because the variables I wanted to use weren't whole numbers, I made a plugin for it. This formula gives a multiplier for each number rolled: i.e. (1, 50%); (2, 80%); (5, 170%)
