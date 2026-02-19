@@ -24,4 +24,4 @@ and generates the new attack stat for the damage.
 The multiplier can be changed using the "const mult" line in each respective section.
 
 
-[(A + (roll - 1) * B)] with A being the lowest multiplier, and B being the incremental increase of multiplier for each tier.
+[(A + (roll - 1) * B)] with A being the lowest multiplier possible, and B being the incremental increase of multiplier for each tier.
