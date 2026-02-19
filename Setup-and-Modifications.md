@@ -18,10 +18,10 @@ Originally, this plugin was meant for random attack multipliers on Rogue skills:
 Because the variables I wanted to use weren't whole numbers, I made a plugin for it. This formula gives a multiplier for each number rolled: i.e. (1, 50%); (2, 80%); (5, 170%)
 and generates the new attack stat for the damage.
 
-<img width="766" height="178" alt="image" src="https://github.com/user-attachments/assets/a9dadfbb-d528-4ec2-894d-c7dc4f1e3eb2" />
+<img width="753" height="199" alt="Screenshot 2026-02-18 225445" src="https://github.com/user-attachments/assets/6fe983c8-04d8-43c7-8fe1-2a3974feb86c" />
 
 
-The results can be changed by editing the "**diceScale**" line. 
+The multiplier can be changed using the "const mult" line in each respective section.
 
 
-[(A + (roll - 1) * B)] with A being the lowest multiplier, and B being the additive increase of multiplier for each tier.
+[(A + (roll - 1) * B)] with A being the lowest multiplier, and B being the incremental increase of multiplier for each tier.
